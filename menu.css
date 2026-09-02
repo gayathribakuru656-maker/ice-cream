@@ -1,0 +1,415 @@
+```css
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff9fb;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: #e75480;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e75480;
+}
+
+
+/* =========================
+   MENU HERO
+========================= */
+
+.menu-hero {
+    height: 420px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(231, 84, 128, 0.75),
+            rgba(231, 84, 128, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.menu-hero p {
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.menu-hero h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+.menu-hero span {
+    font-size: 17px;
+}
+
+
+/* =========================
+   MENU SECTION
+========================= */
+
+.menu-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #e75480;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.menu-section > h2 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.description {
+    color: #777;
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   CATEGORY TITLE
+========================= */
+
+.category-title {
+    text-align: left;
+    font-size: 27px;
+    margin: 55px 0 25px;
+    color: #333;
+
+    border-left: 5px solid #e75480;
+    padding-left: 15px;
+}
+
+
+/* =========================
+   MENU GRID
+========================= */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* =========================
+   MENU CARD
+========================= */
+
+.menu-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+    text-align: left;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 35px rgba(231, 84, 128, 0.18);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+.menu-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.menu-content {
+    padding: 20px;
+}
+
+.menu-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.menu-content p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+
+    min-height: 50px;
+}
+
+
+/* =========================
+   PRICE + BUTTON
+========================= */
+
+.item-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 15px;
+}
+
+.item-bottom strong {
+    font-size: 22px;
+    color: #e75480;
+}
+
+.item-bottom button {
+    border: none;
+
+    background: #333;
+    color: white;
+
+    padding: 9px 18px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    font-family: inherit;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.item-bottom button:hover {
+    background: #e75480;
+}
+
+
+/* =========================
+   ORDER SECTION
+========================= */
+
+.order-section {
+    margin-top: 80px;
+
+    padding: 55px 25px;
+
+    border-radius: 25px;
+
+    background: #ffe9f0;
+}
+
+.order-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.order-section p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.order-section a {
+    display: inline-block;
+
+    background: #e75480;
+    color: white;
+
+    padding: 13px 28px;
+
+    border-radius: 30px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.order-section a:hover {
+    background: #c93f68;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #292929;
+    color: white;
+
+    text-align: center;
+
+    padding: 45px 20px;
+}
+
+footer h3 {
+    color: #ff9fba;
+    font-size: 22px;
+}
+
+footer p {
+    color: #ccc;
+    margin: 10px 0;
+}
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: white;
+    margin: 0 10px;
+
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #ff9fba;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 950px) {
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-hero h1 {
+        font-size: 45px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .menu-hero {
+        height: 350px;
+        padding: 20px;
+    }
+
+    .menu-hero h1 {
+        font-size: 34px;
+    }
+
+    .menu-hero span {
+        font-size: 14px;
+    }
+
+    .menu-section > h2 {
+        font-size: 30px;
+    }
+
+    .category-title {
+        font-size: 23px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .order-section h2 {
+        font-size: 25px;
+    }
+}
+```

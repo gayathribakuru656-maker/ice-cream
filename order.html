@@ -1,0 +1,212 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Now | Anvisha Ice Cream Parlour</title>
+
+    <link rel="stylesheet" href="order.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                🍦 Anvisha
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Order Section -->
+    <section class="order-page">
+
+        <div class="order-container">
+
+            <div class="order-heading">
+
+                <p>ANVISHA ICE CREAM PARLOUR</p>
+
+                <h1>Order Your Favourite 🍦</h1>
+
+                <span>
+                    Fill in the details below and enjoy
+                    your favourite ice cream!
+                </span>
+
+            </div>
+
+
+            <!-- Order Form -->
+            <form class="order-form">
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="flavour">
+                        Choose Flavour
+                    </label>
+
+                    <select id="flavour" required>
+
+                        <option value="">
+                            Select an ice cream
+                        </option>
+
+                        <option value="chocolate">
+                            Chocolate - ₹80
+                        </option>
+
+                        <option value="strawberry">
+                            Strawberry - ₹90
+                        </option>
+
+                        <option value="vanilla">
+                            Vanilla - ₹70
+                        </option>
+
+                        <option value="pista">
+                            Pista - ₹90
+                        </option>
+
+                        <option value="royal-sundae">
+                            Royal Sundae - ₹130
+                        </option>
+
+                        <option value="fruit-sundae">
+                            Fruit Sundae - ₹150
+                        </option>
+
+                        <option value="anvisha-special">
+                            Anvisha Special - ₹180
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="quantity">
+                        Quantity
+                    </label>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        min="1"
+                        value="1"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="address">
+                        Delivery Address
+                    </label>
+
+                    <textarea
+                        id="address"
+                        rows="4"
+                        placeholder="Enter your address"
+                        required></textarea>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Special Instructions
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="3"
+                        placeholder="Any special request?"></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    🛒 Place Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>🍦 Anvisha Ice Cream Parlour</h3>
+
+        <p>Happiness in every scoop!</p>
+
+        <p class="copyright">
+            © 2026 Anvisha Ice Cream Parlour. All Rights Reserved.
+        </p>
+
+    </footer>
+<script src="script.js"></script>
+</body>
+
+</html>
+```

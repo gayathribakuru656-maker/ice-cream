@@ -1,0 +1,307 @@
+```css
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff9fb;
+    color: #333;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background: white;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+
+    padding: 18px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: #e75480;
+}
+
+.nav-links {
+    list-style: none;
+
+    display: flex;
+
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #333;
+
+    text-decoration: none;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e75480;
+}
+
+
+/* =========================
+   ORDER PAGE
+========================= */
+
+.order-page {
+    min-height: 100vh;
+
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(
+            rgba(255, 249, 251, 0.92),
+            rgba(255, 249, 251, 0.92)
+        ),
+        url("https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+.order-container {
+    max-width: 650px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.order-heading {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.order-heading p {
+    color: #e75480;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.order-heading h1 {
+    font-size: 35px;
+
+    margin: 10px 0;
+}
+
+.order-heading span {
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.order-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #e75480;
+
+    box-shadow:
+        0 0 0 3px rgba(231, 84, 128, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.submit-btn {
+    border: none;
+
+    background: #e75480;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 5px;
+}
+
+.submit-btn:hover {
+    background: #c93f68;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(231, 84, 128, 0.3);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #292929;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+footer h3 {
+    color: #ff9fba;
+
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #ccc;
+
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 15px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 13px;
+
+        font-size: 13px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .order-page {
+        padding: 40px 15px;
+    }
+
+    .order-container {
+        padding: 30px 20px;
+    }
+
+    .order-heading h1 {
+        font-size: 28px;
+    }
+}
+```
